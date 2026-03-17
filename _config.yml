@@ -1,0 +1,11 @@
+title: Noctis Labs
+theme: null
+plugins: []
+exclude:
+  - README.md
+  - LICENSE
+include:
+  - index.html
+  - back.png
+  - trimmed_logo.png
+  - dashboard.png
